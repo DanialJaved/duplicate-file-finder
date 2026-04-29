@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Build artifacts
+build/
+dist/
+*.spec
+release/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
