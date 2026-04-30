@@ -9,6 +9,8 @@ build/
 dist/
 *.spec
 release/
+*.pkg
+duplicate_report.csv
 
 # OS/editor
 .DS_Store
